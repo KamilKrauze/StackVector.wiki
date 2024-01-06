@@ -24,3 +24,12 @@ This is a reference guide that describes what each operator, function and macro 
 ### `size_t total_capacity() const`
 ### `bool is_empty() const`
 
+## Operator Overload
+### `stack_vector<T>& operator= (const stack_vector<T>& rhs)`
+### `T& operator[] (size_t index)`
+### `bool operator== (const stack_vector<T> rhs)`
+### `bool operator!= (const stack_vector<T> rhs)`
+### `bool operator<  (const stack_vector<T> rhs)`
+### `bool operator<= (const stack_vector<T> rhs)`
+### `bool operator>  (const stack_vector<T> rhs)`
+### `bool operator>= (const stack_vector<T> rhs)`
