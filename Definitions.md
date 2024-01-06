@@ -1,10 +1,10 @@
 This is a reference guide that describes what each operator, function and macro does in the `stack_vector` class.
 
 ## Constructors / Destructors
-### `stack_vector();`
-### `stack_vector(size_t size);`
-### `stack_vector(std::initializer_list<T> init_list);`
-### `~stack_vector();`
+### `stack_vector()`
+### `stack_vector(size_t size)`
+### `stack_vector(std::initializer_list<T> init_list)`
+### `~stack_vector()`
 
 ## Modifiers
 ### `void push_back(T value)`
