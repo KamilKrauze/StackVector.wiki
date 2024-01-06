@@ -224,7 +224,6 @@ This is a reference guide that describes what each member variable, operator, fu
 
 > ### `bool is_empty() const`
 > Checks if the `stack_vector<T>` is empty.
-> ***
 
 ## Operator Overload
 > ### `stack_vector<T>& operator= (const stack_vector<T>& rhs)`
