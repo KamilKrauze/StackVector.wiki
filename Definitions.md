@@ -171,7 +171,7 @@ This is a reference guide that describes what each member variable, operator, fu
 > ```
 ***
 
->### `void resize(size_t size)`
+> ### `void resize(size_t size)`
 >Changes the size of the `stack_vector<T>` to either shrink or expand.
 > > NOTE: If this does shrink, any values that exist over the specified size will cease to exist.
 > #### Example
@@ -196,6 +196,9 @@ This is a reference guide that describes what each member variable, operator, fu
 > ```
 > 2
 > ```
+
+<br>
+<br>
 
 ## Element Access
 > ### `T front()`
@@ -224,6 +227,9 @@ This is a reference guide that describes what each member variable, operator, fu
 
 > ### `bool is_empty() const`
 > Checks if the `stack_vector<T>` is empty.
+
+<br>
+<br>
 
 ## Operator Overload
 > ### `stack_vector<T>& operator= (const stack_vector<T>& rhs)`
