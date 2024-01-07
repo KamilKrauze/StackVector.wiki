@@ -49,12 +49,17 @@ This is a reference guide that describes what each member variable, operator, fu
 > ```
 ***
 > ### `~stack_vector()`
-> Destructs the instanced object.
+> Destructs the instanced object and free's the stack allocated data.
 
 <br>
 <br>
 
 ## Modifiers
+> ### `void update_capacity()`
+> Simple helper function that updates the `m_capacity` value.
+
+***
+
 > ### `void push_back(T value)`
 > Adds a new element to the array, resulting in the array expanding to accomodate this value.
 > #### Example
