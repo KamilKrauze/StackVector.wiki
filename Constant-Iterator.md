@@ -1,14 +1,18 @@
-> ### `inline const_iterator() noexcept : m_ptr() {}`
+## Allocation
+> ### `inline const_iterator() noexcept`
 
-> ### `inline const_iterator(PointerType ptr) noexcept : m_ptr(ptr) { }`
-
-> ### `_NODISCARD inline ReferenceType operator[](const size_t index) const noexcept { return *(m_ptr[index]); }`
-
-> ### `_NODISCARD inline PointerType operator->() const noexcept { return m_ptr; }`
-
-> ### `_NODISCARD inline ReferenceType operator*() const noexcept { return *m_ptr; }`
+> ### `inline const_iterator(PointerType ptr) noexcept`
 ---
-## Arithmetic
+
+## Accessor operators
+> ### `_NODISCARD inline ReferenceType operator[](const size_t index) const noexcept`
+
+> ### `_NODISCARD inline PointerType operator->() const noexcept`
+
+> ### `_NODISCARD inline ReferenceType operator*() const noexcept`
+---
+
+## Arithmetical operators
 > ### ``inline const_iterator& operator++() noexcept``
 
 > ### ``inline const_iterator operator++(int) noexcept``
@@ -27,7 +31,6 @@
 ---
 
 ## Relational Operators
-
 > ### `bool operator==(const const_iterator& other) const noexcept`
 
 > ### `bool operator!=(const const_iterator& other) const noexcept`
