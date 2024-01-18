@@ -4,5 +4,5 @@ Welcome to the wiki, here you can find descriptive information about the interal
 ## Index
 - [Constant Iterator](https://github.com/KamilKrauze/StackVector/wiki/Constant-Iterator)
 - [Iterator]()
-- [Stack Vector](https://github.com/KamilKrauze/StackVector/wiki/Definitions)
+- [Stack Vector](https://github.com/KamilKrauze/StackVector/wiki/StackVector)
 - [Tests]()
