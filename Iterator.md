@@ -8,9 +8,10 @@
 > ### `ReferenceType = ValueType&`
 > The type reference of `typename T` of `stack_vector`.
 
-## Member Variables
-> ### `PointerType m_ptr`
-> This points to the address of `m_data` of `stack_vector`.
+## Member Variables (inherited)
+|    Name    |      Type     | Visibility | Description                                               |
+|------------|---------------|------------|-----------------------------------------------------------|
+|   `m_ptr`  | `PointerType` | `private`  | This points to the address of `m_data` of `stack_vector`. |
 
 ## Allocation
 > ### `iterator()`
