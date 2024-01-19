@@ -1,5 +1,5 @@
 ## Description
-This is a iterator type commonly used as an input parameter of functions using iterators that will not have their values changed.
+This is an iterator type commonly used as an input parameter of functions using iterators that will not have their values changed.
 
 ## Custom typenames
 > ### `ValueType = typename stack_vector::ValueType`
