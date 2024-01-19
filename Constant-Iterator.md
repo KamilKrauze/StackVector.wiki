@@ -7,6 +7,7 @@
 
 > ### `ReferenceType = ValueType&`
 > The type reference of `typename T` of `stack_vector`.
+---
 
 ## Member Variables (inherited)
 |    Name    |      Type     | Visibility | Description                                               |
