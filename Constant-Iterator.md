@@ -1,44 +1,63 @@
 ## Allocation
-> ### `inline const_iterator() noexcept`
+> ### `const_iterator()`
+> Default constructor
 
-> ### `inline const_iterator(PointerType ptr) noexcept`
+> ### `const_iterator(PointerType ptr)`
+> Copy constructor which assigns `m_ptr` to point at the `m_data` of `stack_vector<T>`.
 ---
 
 ## Accessor operators
-> ### `_NODISCARD inline ReferenceType operator[](const size_t index) const noexcept`
+> ### `ReferenceType operator[](const size_t index)`
+> Allows to index the array pointed at `m_data`.
 
-> ### `_NODISCARD inline PointerType operator->() const noexcept`
+> ### `PointerType operator->()`
+> Returns `m_ptr`.
 
-> ### `_NODISCARD inline ReferenceType operator*() const noexcept`
+> ### `ReferenceType operator*()`
+> Returns reference to 'm_ptr'.
 ---
 
 ## Arithmetical operators
-> ### ``inline const_iterator& operator++() noexcept``
+> ### ``const_iterator& operator++()``
+> Prefix increment `m_ptr`.
 
-> ### ``inline const_iterator operator++(int) noexcept``
+> ### ``const_iterator operator++(int)``
+> Postfix increment `m_ptr`.
 
-> ### ``inline const_iterator& operator--() noexcept``
+> ### ``const_iterator& operator--()``
+> Prefix decrement `m_ptr`.
 
-> ### ``inline const_iterator operator--(int) noexcept``
+> ### ``const_iterator operator--(int)``
+> Postfix decrement `m_ptr`.
 
-> ### ``inline const_iterator& operator+=(const size_t val) noexcept``
+> ### ``const_iterator& operator+=(const size_t val)``
+> Allows for indexing the array easily.
 
-> ### ``_NODISCARD inline const_iterator operator+(const size_t val) const noexcept``
+> ### ``const_iterator operator+(const size_t val)``
+> Allows for indexing the array easily.
 
-> ### ``inline const_iterator& operator-=(const size_t val) noexcept``
+> ### ``const_iterator& operator-=(const size_t val)``
+> Allows for indexing the array easily.
 
-> ### ``_NODISCARD inline const_iterator operator-(const size_t val) const noexcept``
+> ### ``const_iterator operator-(const size_t val)``
+> Allows for indexing the array easily.
 ---
 
 ## Relational Operators
-> ### `bool operator==(const const_iterator& other) const noexcept`
+> ### `bool operator==(const const_iterator& other)`
+> If `m_ptr` value is the same as other `m_ptr`.
 
-> ### `bool operator!=(const const_iterator& other) const noexcept`
+> ### `bool operator!=(const const_iterator& other)`
+> If `m_ptr` value is not the same as other `m_ptr`.
 
-> ### `bool operator>=(const const_iterator& other) const noexcept`
+> ### `bool operator>=(const const_iterator& other)`
+> If `m_ptr` value is greater than or equal to other `m_ptr`.
 
-> ### `bool operator<=(const const_iterator& other) const noexcept`
+> ### `bool operator<=(const const_iterator& other)`
+> If `m_ptr` value is less than or equal to other `m_ptr`.
 
-> ### `bool operator>(const const_iterator& other) const noexcept`
+> ### `bool operator>(const const_iterator& other)`
+> If `m_ptr` value is greater than to other `m_ptr`.
 
-> ### `bool operator<(const const_iterator& other) const noexcept`
+> ### `bool operator<(const const_iterator& other)`
+> If `m_ptr` value is less than to other `m_ptr`.
