@@ -1,3 +1,17 @@
+## Custom typenames
+> ### `ValueType = typename stack_vector::ValueType`
+> The type of `typename T` of `stack_vector`.
+
+> ### `PointerType = ValueType*`
+> The type pointer of `typename T` of `stack_vector`.
+
+> ### `ReferenceType = ValueType&`
+> The type reference of `typename T` of `stack_vector`.
+
+## Member Variables
+> ### `PointerType m_ptr`
+> This points to the address of `m_data` of `stack_vector`.
+
 ## Allocation
 > ### `iterator()`
 > Default constructor
