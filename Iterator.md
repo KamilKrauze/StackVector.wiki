@@ -1,5 +1,5 @@
 ## Description
-Inherits from [`cons_iterator`](./Constant-Iterator)
+Inherits from [`const_iterator`](./Constant-Iterator)
 
 This is an iterator type is commonly used as the function output type upon using iterators to alter the contents of the `stack_vector` where it returns an index pointing at a location of the new altered `stack_vector`.
 
