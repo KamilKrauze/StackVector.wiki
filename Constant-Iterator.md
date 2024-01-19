@@ -1,3 +1,6 @@
+## Description
+This is a iterator type commonly used as an input parameter of functions using iterators that will not have their values changed.
+
 ## Custom typenames
 > ### `ValueType = typename stack_vector::ValueType`
 > The type of `typename T` of `stack_vector`.
@@ -9,7 +12,7 @@
 > The type reference of `typename T` of `stack_vector`.
 ---
 
-## Member Variables (inherited)
+## Member Variables
 |    Name    |      Type     | Visibility | Description                                               |
 |------------|---------------|------------|-----------------------------------------------------------|
 |   `m_ptr`  | `PointerType` | `private`  | This points to the address of `m_data` of `stack_vector`. |
